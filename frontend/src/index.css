@@ -1,0 +1,370 @@
+@import "tailwindcss";
+
+.app-nav {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 3.25rem;
+    overflow-x: auto;
+    border-bottom: 1px solid rgb(255 255 255 / 35%);
+    border-radius: 0;
+    box-shadow: none;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease,
+        visibility 0.2s;
+}
+
+.app-nav::-webkit-scrollbar {
+    display: none;
+}
+
+.app-nav > a {
+    display: inline-flex;
+    flex: 0 0 auto;
+    min-height: 2.5rem;
+    align-items: center;
+    justify-content: center;
+    padding: 0.55rem 0.85rem;
+    border-radius: 9999px;
+    font-size: 1rem;
+    line-height: 1.2;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.app-nav > a:hover {
+    background-color: rgb(255 255 255 / 10%);
+}
+
+.app-nav-hidden {
+    transform: translateY(calc(-100% - 1rem));
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+@media (max-width: 639px) {
+    .site-footer {
+        margin-top: 2rem;
+        padding: 1rem;
+    }
+
+    .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .app-shell {
+        box-sizing: border-box;
+        width: 100%;
+        min-height: 100vh;
+        padding: 1rem;
+    }
+
+    .app-nav {
+        box-sizing: border-box;
+        top: 0.5rem;
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        gap: 0.1rem;
+        padding: 0.25rem 0.1rem;
+    }
+
+    .app-nav > a {
+        min-height: 2.75rem;
+        padding: 0.4rem 0.35rem;
+        font-size: 0.8rem;
+    }
+
+    .app-nav-brand {
+        padding-right: 0.25rem;
+        padding-left: 0.25rem;
+        font-size: 0.55rem;
+    }
+
+    .app-nav-brand img {
+        width: 1.25rem;
+        height: 1.25rem;
+    }
+
+    .app-nav > a > svg {
+        width: 1.25rem;
+        height: 1.25rem;
+    }
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+    }
+
+    .product-card {
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: 24rem;
+        margin: 0;
+    }
+
+    .product-card > img {
+        width: auto;
+        max-width: 100%;
+        height: 12rem;
+        object-fit: contain;
+    }
+
+    .product-details-card {
+        margin: 0;
+        padding: 1rem;
+    }
+
+    .product-details-image {
+        width: auto;
+        max-width: 100%;
+        height: auto;
+        max-height: 40vh;
+        object-fit: contain;
+    }
+
+    .cart-page {
+        height: auto;
+        min-height: calc(100vh - 6rem);
+        padding: 0.25rem;
+    }
+
+    .cart-item {
+        display: grid;
+        grid-template-columns: 4rem minmax(0, 1fr);
+        gap: 0.5rem 0.75rem;
+        align-items: center;
+    }
+
+    .cart-item-image {
+        width: 4rem;
+        height: 4rem;
+        object-fit: contain;
+    }
+
+    .cart-item h1,
+    .cart-item h2 {
+        min-width: 0;
+        margin: 0;
+        overflow-wrap: anywhere;
+        font-size: 0.95rem;
+    }
+
+    .cart-item > div {
+        grid-column: 2;
+        margin-left: 0;
+    }
+
+    .responsive-form {
+        box-sizing: border-box;
+        width: 100%;
+        height: auto;
+        min-height: calc(100vh - 6rem);
+        padding: 1rem;
+    }
+
+    .responsive-form input:not([type="checkbox"]),
+    .responsive-form textarea {
+        max-width: 100%;
+        font-size: 1rem;
+    }
+
+    .responsive-form button {
+        max-width: 100%;
+        margin-right: 0;
+        margin-left: 0;
+        padding: 0.75rem 1rem;
+        font-size: 1rem;
+    }
+
+    .settings-form {
+        width: 100%;
+    }
+
+    .settings-actions {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+        margin: 1rem 0 0;
+    }
+
+    .settings-actions button {
+        width: 100%;
+        margin: 0;
+    }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+    .site-footer {
+        padding: 1.5rem;
+    }
+
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .app-shell {
+        box-sizing: border-box;
+        width: 100%;
+        min-height: 100vh;
+        padding: 1.5rem;
+    }
+
+    .app-nav {
+        width: 100%;
+        gap: 0.5rem 0.75rem;
+    }
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.25rem;
+    }
+
+    .product-card {
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: 25rem;
+        margin: 0;
+    }
+
+    .product-card > img {
+        width: auto;
+        max-width: 100%;
+        height: 13rem;
+        object-fit: contain;
+    }
+
+    .product-details-image {
+        width: auto;
+        max-width: 100%;
+        height: auto;
+        max-height: 45vh;
+        object-fit: contain;
+    }
+
+    .cart-page {
+        height: auto;
+    }
+
+    .cart-item {
+        display: grid;
+        grid-template-columns: 6rem minmax(0, 1fr) auto auto;
+        gap: 1rem;
+        align-items: center;
+    }
+
+    .cart-item-image {
+        width: 6rem;
+        height: 6rem;
+        object-fit: contain;
+    }
+
+    .cart-item h1 {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .cart-item > div {
+        margin-left: 0;
+    }
+
+    .responsive-form {
+        box-sizing: border-box;
+        max-width: 44rem;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .responsive-form input:not([type="checkbox"]),
+    .responsive-form textarea {
+        max-width: 100%;
+        font-size: 1.25rem;
+    }
+
+    .settings-form {
+        width: 90%;
+    }
+
+    .settings-actions {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+        margin: 1rem 0 0;
+    }
+
+    .settings-actions button {
+        margin: 0;
+    }
+}
+
+@media (min-width: 1024px) {
+    .site-footer {
+        padding: 2rem;
+    }
+
+    .contact-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .app-shell {
+        box-sizing: border-box;
+        width: 100%;
+        min-height: 100vh;
+    }
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+
+    .product-card {
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        min-height: 26rem;
+        margin: 0;
+    }
+
+    .product-card > img {
+        width: auto;
+        max-width: 100%;
+        height: 14rem;
+        object-fit: contain;
+    }
+
+    .product-details-image {
+        width: auto;
+        max-width: 100%;
+        height: auto;
+        max-height: 50vh;
+        object-fit: contain;
+    }
+
+    .cart-page {
+        height: auto;
+        max-width: 80rem;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .responsive-form {
+        max-width: 54rem;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    .settings-form {
+        width: 70%;
+    }
+}
