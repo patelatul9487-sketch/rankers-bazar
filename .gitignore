@@ -24,7 +24,7 @@ lerna-debug.log*
 !**/.env.example
 
 # Local data containing user records and passwords
-/backend/db.json
+
 
 # Editor and operating-system files
 **/.vscode/*
