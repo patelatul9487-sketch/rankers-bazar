@@ -36,7 +36,7 @@ const Nav = () => {
         >
             <NavLink className="app-brand" to="/" aria-label="Rankers Bazar home">
                 <img
-                    src="/rankers-bazar.svg"
+                    src="/logo.svg"
                     alt="Rankers Bazar"
                     className="app-brand-logo"
                 />

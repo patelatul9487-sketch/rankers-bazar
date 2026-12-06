@@ -31,7 +31,7 @@ const Signup = () => {
         }
     };
     return (
-        <form onSubmit={handleSubmit(SignupHandler)} className="responsive-form w-full p-5">
+        <form onSubmit={handleSubmit(SignupHandler)} className="responsive-form w-auto  p-5">
             <input
                 {...register("username", { required: true })}
                 className="w-full text-3xl mb-5 p-2 border-b outline-0"

@@ -27,7 +27,7 @@ const Signin = () => {
         }
     };
     return (
-        <form onSubmit={handleSubmit(SigninHandler)} className="responsive-form w-full h-screen p-5">
+        <form onSubmit={handleSubmit(SigninHandler)} className="responsive-form w-full p-5">
             <input
                 {...register("identifier", { required: true })}
                 className="w-full text-3xl mb-5 p-2 border-b outline-0"
