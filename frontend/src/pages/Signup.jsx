@@ -60,7 +60,7 @@ const Signup = () => {
             {error && <p className="mt-3 text-red-600" role="alert">{error}</p>}
             <p className="mt-3">
                 Already have an account?{" "}
-                <Link className="text-blue-400" to="/signin" replace>
+                <Link className="text-red-900" to="/signin" replace>
                     Signin
                 </Link>
             </p>

@@ -31,6 +31,30 @@ const ContactCopyright = () => (
                 </p>
             </div>
         </section>
+        <section
+            className="mt-6 flex flex-col gap-2 border-t border-stone-200 pt-5 text-sm sm:flex-row sm:items-center sm:justify-between"
+            aria-label="Developer attribution"
+        >
+            <p>
+                <span className="text-stone-600">Developed by </span>
+                <a
+                    className="font-semibold text-emerald-700 underline-offset-2 hover:underline"
+                    href="https://ranker.codes"
+                    target="_blank"
+                    rel="noreferrer"
+                >
+                    ranker.codes
+                </a>
+            </p>
+            <a
+                className="w-fit font-medium text-emerald-700 underline-offset-2 hover:underline"
+                href="https://ranker.codes"
+                target="_blank"
+                rel="noreferrer"
+            >
+                Visit website
+            </a>
+        </section>
         <p className="mt-6 border-t border-stone-200 pt-4 text-center text-sm text-stone-500">
             &copy; {new Date().getFullYear()} Rankers Bazar. All rights
             reserved.

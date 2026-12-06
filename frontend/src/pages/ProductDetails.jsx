@@ -10,7 +10,11 @@ import {
 import { asyncupdateuser } from "../store/actions/userActions";
 import { lazyloadproduct } from "../store/reducers/productSlice";
 import { addProductToCart } from "../utils/cart";
-import formatRupees from "../utils/formatRupees";
+
+const rupeeFormatter = new Intl.NumberFormat("en-IN", {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+});
 
 const ProductDetails = () => {
     const dispatch = useDispatch();
@@ -146,7 +150,7 @@ const ProductDetails = () => {
                 <h1 className="text-4xl">{product?.title}</h1>
                 <p className="mt-5">{product?.description}</p>
                 <p className="my-5 text-red-400 text-5xl">
-                    {formatRupees(product.price)}
+                    Rs. {rupeeFormatter.format(Number(product.price))}
                 </p>
                 {actionError && (
                     <p className="text-red-700" role="alert">

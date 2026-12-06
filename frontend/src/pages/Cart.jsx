@@ -1,7 +1,11 @@
 import { useDispatch, useSelector } from "react-redux";
 import { asyncupdateuser } from "../store/actions/userActions";
 import { useState } from "react";
-import formatRupees from "../utils/formatRupees";
+
+const rupeeFormatter = new Intl.NumberFormat("en-IN", {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+});
 
 const Cart = () => {
     const dispatch = useDispatch();
@@ -73,7 +77,9 @@ const Cart = () => {
                             alt=""
                         />
                         <h1>{ci.product.title}</h1>
-                        <h2>{formatRupees(ci.product.price)}</h2>
+                        <h2>
+                            Rs. {rupeeFormatter.format(Number(ci.product.price))}
+                        </h2>
                         <div className="flex justify-center align-top gap-0.5 ml-2">
                             <span>
                             <button
@@ -116,7 +122,7 @@ const Cart = () => {
                                         {item.product.title} × {item.quantity}
                                     </span>
                                     <span className="font-medium">
-                                        {formatRupees(itemTotal)}
+                                        Rs. {rupeeFormatter.format(itemTotal)}
                                     </span>
                                 </li>
                             );
@@ -126,7 +132,7 @@ const Cart = () => {
                         <div>
                             <h3 className="text-lg font-medium">Total cost</h3>
                             <p className="text-2xl font-bold" aria-label="Cart total">
-                                {formatRupees(totalCost)}
+                                Rs. {rupeeFormatter.format(totalCost)}
                             </p>
                         </div>
                         <button
