@@ -19,7 +19,7 @@ const CreateProduct = () => {
         setError("");
         try {
             await dispatch(asynccreateproduct(product));
-            navigate("/");
+            navigate("/", { replace: true });
         } catch {
             setError("Product could not be created. Please try again.");
         }

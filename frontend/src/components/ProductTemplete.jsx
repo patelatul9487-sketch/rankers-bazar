@@ -13,7 +13,7 @@ const ProductTemplate = ({ p }) => {
 
     const AddtoCartHandler = async () => {
         if (!user) {
-            navigate("/signin");
+            navigate("/signin", { replace: true });
             return;
         }
 
@@ -30,7 +30,11 @@ const ProductTemplate = ({ p }) => {
 
     return (
         <div className="product-card w-[31%] h-[65vh] shadow-lg p-2 mr-5 mb-5">
-            <img className="h-[60%] block mx-auto" src={p.image} alt={p.title} />
+            <img
+                className="h-[60%] block mx-auto"
+                src={p.image}
+                alt={p.title}
+            />
             <h1 className="text-2xl">{p.title.slice(0, 18)}...</h1>
             <p className="mt-5">{p.description.slice(0, 90)}...</p>
             <div className="flex items-center justify-between gap-2 p-3">

@@ -73,7 +73,7 @@ const ProductDetails = () => {
 
     const AddToCartHandler = async () => {
         if (!user) {
-            navigate("/signin");
+            navigate("/signin", { replace: true });
             return;
         }
         if (!product) return;
@@ -108,7 +108,7 @@ const ProductDetails = () => {
         setIsDeleting(true);
         try {
             await dispatch(asyncdeleteproduct(id));
-            navigate("/");
+            navigate("/", { replace: true });
         } catch {
             setActionError("Product could not be deleted.");
         } finally {

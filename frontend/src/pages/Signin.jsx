@@ -16,7 +16,7 @@ const Signin = () => {
         try {
             const signedIn = await dispatch(asyncsigninuser(user));
             if (signedIn) {
-                navigate("/");
+                navigate("/", { replace: true });
             } else {
                 setError("Email/username or password is incorrect.");
             }
@@ -51,7 +51,7 @@ const Signin = () => {
             {error && <p className="mt-3 text-red-600" role="alert">{error}</p>}
             <p className="mt-3">
                 Don't have an account?{" "}
-                <Link className="text-blue-400" to="/signup">
+                <Link className="text-blue-400" to="/signup" replace>
                     Signup
                 </Link>
             </p>
