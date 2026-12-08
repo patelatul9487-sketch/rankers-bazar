@@ -1,16 +1,49 @@
-# React + Vite
+# Rankers Bazar
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Rankers Bazar ek online shopping web application project hai. Isme users products browse kar sakte hain, product details dekh sakte hain, account bana sakte hain aur apne cart ko manage kar sakte hain.
 
-Currently, two official plugins are available:
+> **Note:** Project ka checkout/payment feature abhi implemented nahi hai. “Buy Now” button filhaal sirf message dikhata hai.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Products ki listing aur infinite scrolling
+- Product details dekhne ka page
+- Signup aur signin pages
+- Login ke baad cart aur account settings access
+- Cart mein quantity badhana/ghatana aur total cost dekhna
+- Admin-only product create karne ka page
+- Redux Toolkit ke through application state management
+- Axios se backend API requests
+- React Router ke through page navigation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+### Frontend
+- React
+- Vite
+- Redux Toolkit
+- React Router
+- Axios
+- Tailwind CSS
+- React Hook Form
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend
+- JSON Server
+- `backend/db.json` mein local project data
+
+## Project Structure
+
+
+Rankers bazar/
+├── backend/
+│   ├── db.json
+│   └── package.json
+└── frontend/
+    ├── src/
+    │   ├── api/          # Axios API configuration
+    │   ├── components/   # Reusable UI components
+    │   ├── pages/        # Products, Cart, Signup, Settings etc.
+    │   ├── routes/       # Application routes and access checks
+    │   ├── store/        # Redux store, actions and reducers
+    │   └── utils/        # Shared helper logic
+    └── package.json
