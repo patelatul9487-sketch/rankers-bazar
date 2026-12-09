@@ -46,14 +46,7 @@ const ContactCopyright = () => (
                     ranker.codes
                 </a>
             </p>
-            <a
-                className="w-fit font-medium text-emerald-700 underline-offset-2 hover:underline"
-                href="https://ranker.codes"
-                target="_blank"
-                rel="noreferrer"
-            >
-                Visit website
-            </a>
+           
         </section>
         <p className="mt-6 border-t border-stone-200 pt-4 text-center text-sm text-stone-500">
             &copy; {new Date().getFullYear()} Rankers Bazar. All rights
